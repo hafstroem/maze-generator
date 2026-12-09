@@ -32,5 +32,6 @@
   "bugs": {
     "url": "https://github.com/hafstroem/maze-generator/issues"
   },
-  "homepage": "https://github.com/hafstroem/maze-generator#readme"
+  "homepage": "https://github.com/hafstroem/maze-generator#readme",
+  "packageManager": "pnpm@10.20.0"
 }
